@@ -1,0 +1,7 @@
+# Project ignores
+docs/
+node_modules/
+.DS_Store
+.vscode/
+.idea/
+*.log
