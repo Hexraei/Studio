@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Studio Hexraei — Practical software products solving real-world problems</title>
+  
+  <!-- SEO Metadata -->
+  <meta name="description" content="Studio Hexraei is an independent software studio building practical software products focused on solving real-world problems. We research existing workflows and build simpler, faster, and more accessible tools.">
+  <link rel="canonical" href="https://studio-hexraei.vercel.app">
+  <link rel="icon" type="image/png" href="/images/logo.png">
+
+  <!-- Open Graph / Facebook -->
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://studio-hexraei.vercel.app">
+  <meta property="og:title" content="Studio Hexraei — Practical software products solving real-world problems">
+  <meta property="og:description" content="Studio Hexraei builds productivity, AI, and security platforms. We design software to make workflows simpler, faster, and more accessible.">
+  <meta property="og:image" content="https://studio-hexraei.vercel.app/images/logo.png">
+
+  <!-- Twitter -->
+  <meta property="twitter:card" content="summary_large_image">
+  <meta property="twitter:url" content="https://studio-hexraei.vercel.app">
+  <meta property="twitter:title" content="Studio Hexraei — Practical software products solving real-world problems">
+  <meta property="twitter:description" content="Studio Hexraei builds productivity, AI, and security platforms. We design software to make workflows simpler, faster, and more accessible.">
+  <meta property="twitter:image" content="https://studio-hexraei.vercel.app/images/logo.png">
+
+  <!-- Stylesheet -->
+  <link rel="stylesheet" href="/css/style.css">
+
+  <!-- Schema.org Structured Data -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Organization",
+    "name": "Studio Hexraei",
+    "url": "https://studio-hexraei.vercel.app",
+    "logo": "https://studio-hexraei.vercel.app/images/logo.png",
+    "sameAs": [
+      "https://github.com/Hexraei",
+      "https://linkedin.com/company/studio-hexraei"
+    ],
+    "description": "An independent software studio building practical software products focused on solving real-world problems."
+  }
+  </script>
+</head>
+<body>
+
+  <!-- Navigation Header -->
+  <header id="site-header">
+    <div class="container navbar">
+      <a href="/" class="nav-brand">
+        <img src="/images/logo.png" alt="Studio Hexraei Logo">
+        <span>Studio Hexraei</span>
+      </a>
+      <nav aria-label="Main Navigation">
+        <ul class="nav-menu">
+          <li><a href="/" class="nav-link active">Home</a></li>
+          <li><a href="/#projects-section" class="nav-link">Products</a></li>
+          <li><a href="/about" class="nav-link">About</a></li>
+          <li><a href="/contact" class="nav-link">Contact</a></li>
+        </ul>
+      </nav>
+      <button class="hamburger" id="hamburger" aria-label="Toggle navigation menu">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- Mobile Overlay Navigation -->
+  <div class="mobile-nav-overlay" id="mobile-nav">
+    <nav aria-label="Mobile Navigation">
+      <ul class="mobile-menu-list">
+        <li><a href="/">Home</a></li>
+        <li><a href="/#projects-section">Products</a></li>
+        <li><a href="/about">About</a></li>
+        <li><a href="/contact">Contact</a></li>
+      </ul>
+    </nav>
+  </div>
+
+  <!-- Main Content -->
+  <main>
+    
+    <!-- Hero Section -->
+    <section class="hero">
+      <div class="container hero-content fade-in-up appeared">
+        <h1 id="main-headline">Building practical software products that solve real-world problems.</h1>
+        <p class="lead">Studio Hexraei is an independent software studio. We identify inefficient workflows, research how people solve them today, and build focused tools that make those processes simpler, faster, and more accessible.</p>
+        
+        <!-- Priority Callouts -->
+        <div class="priority-callouts">
+          <span class="priority-label"><i>Our top most projects</i></span>
+          <div class="priority-grid">
+            <div class="card">
+              <div class="card-header">
+                <span class="card-category">Developer Tools</span>
+                <span class="badge badge-development">In Development</span>
+              </div>
+              <h2 class="card-title"><a href="/products/project-ember">Project Ember</a></h2>
+              <p class="card-desc">Open-source vulnerability analysis platform designed to identify security flaws in AI-generated software before deployment.</p>
+              <a href="/products/project-ember" class="btn-link">View project</a>
+            </div>
+            
+            <div class="card">
+              <div class="card-header">
+                <span class="card-category">Enterprise Security</span>
+                <span class="badge badge-future">Future Project</span>
+              </div>
+              <h2 class="card-title"><a href="/products/project-cicada">Project Cicada</a></h2>
+              <p class="card-desc">AI-driven runtime sandbox containment and policy monitoring layer for safe autonomous code execution.</p>
+              <a href="/products/project-cicada" class="btn-link">View project</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Split Pane Projects Section -->
+    <section class="section" id="projects-section">
+      <div class="container">
+        <h2 class="section-title">Product Portfolio</h2>
+        <p style="margin-bottom: 3rem; max-width: 700px;">Our current portfolio spans productivity applications, enterprise security layers, and platform services. Select a project below to examine the problem, solution, and core features.</p>
+        
+        <div class="split-pane fade-in-up">
+          <!-- Left List Panel -->
+          <div class="split-list" role="tablist" aria-label="Projects Selector">
+            <span class="split-list-title">Completed & In Development</span>
+            <button class="split-item active" data-project="project-ember" role="tab" aria-selected="true">
+              <span>Project Ember</span>
+              <span class="split-item-arrow">→</span>
+            </button>
+            <button class="split-item" data-project="dual-timer" role="tab" aria-selected="false">
+              <span>Dual Timer</span>
+              <span class="split-item-arrow">→</span>
+            </button>
+            <button class="split-item" data-project="playpair" role="tab" aria-selected="false">
+              <span>PlayPair</span>
+              <span class="split-item-arrow">→</span>
+            </button>
+            <button class="split-item" data-project="campfire" role="tab" aria-selected="false">
+              <span>Campfire</span>
+              <span class="split-item-arrow">→</span>
+            </button>
+
+            <span class="split-list-title">Future Concepts</span>
+            <button class="split-item" data-project="project-cicada" role="tab" aria-selected="false">
+              <span>Project Cicada</span>
+              <span class="split-item-arrow">→</span>
+            </button>
+            <button class="split-item" data-project="abroad-assistance" role="tab" aria-selected="false">
+              <span>Abroad Assistance</span>
+              <span class="split-item-arrow">→</span>
+            </button>
+            <button class="split-item" data-project="klin" role="tab" aria-selected="false">
+              <span>AI App Creation Platform (Klin)</span>
+              <span class="split-item-arrow">→</span>
+            </button>
+            <button class="split-item" data-project="drift" role="tab" aria-selected="false">
+              <span>Drift</span>
+              <span class="split-item-arrow">→</span>
+            </button>
+            <button class="split-item" data-project="ledge" role="tab" aria-selected="false">
+              <span>Ledge</span>
+              <span class="split-item-arrow">→</span>
+            </button>
+          </div>
+
+          <!-- Right Details Panel -->
+          <div class="split-detail-pane" id="project-detail-pane">
+            <div class="split-content" id="project-detail-content">
+              <!-- Content injected dynamically via main.js -->
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- About Summary Section -->
+    <section class="section" id="about-summary">
+      <div class="container">
+        <h2 class="section-title">About the Studio</h2>
+        <div class="about-block fade-in-up">
+          <p class="lead">Studio Hexraei was created to build software around real-world problems rather than technology trends.</p>
+          <p>Every project begins with understanding an existing workflow, researching how people solve it today, and identifying opportunities to make that process simpler through software. We prioritize readable layouts, clean engineering, and thoughtful design over marketing-heavy content.</p>
+          <p><a href="/about" class="btn">Read our philosophy</a></p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="section" id="contact-summary">
+      <div class="container">
+        <h2 class="section-title">Connect</h2>
+        <p style="margin-bottom: 3rem; max-width: 600px;">We believe in sharing our research and code. Follow our development updates or explore our source projects directly through our channels.</p>
+        <div class="contact-grid fade-in-up">
+          <div class="contact-channel">
+            <span class="channel-label">Open Source</span>
+            <h3 class="channel-title">GitHub Repository</h3>
+            <p>Explore codebase resources, active pull requests, and file issues for our open-source tools.</p>
+            <a href="https://github.com/Hexraei" target="_blank" rel="noopener noreferrer" class="channel-link">github.com/Hexraei</a>
+          </div>
+          <div class="contact-channel">
+            <span class="channel-label">Professional updates</span>
+            <h3 class="channel-title">LinkedIn Company Page</h3>
+            <p>Keep track of official product announcements, launch dates, and studio milestones.</p>
+            <a href="https://linkedin.com/company/studio-hexraei" target="_blank" rel="noopener noreferrer" class="channel-link">linkedin.com/company/studio-hexraei</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Footer -->
+  <footer>
+    <div class="container footer-content">
+      <div>
+        <span>Studio Hexraei &copy; 2026</span>
+      </div>
+      <ul class="footer-links">
+        <li><a href="/legal/privacy">Privacy Policy</a></li>
+        <li><a href="/legal/tos">Terms of Service</a></li>
+        <li><a href="/legal/cookies">Cookie Policy</a></li>
+        <li><a href="/legal/disclaimer">Disclaimer</a></li>
+        <li><a href="https://github.com/Hexraei" target="_blank" rel="noopener noreferrer">GitHub</a></li>
+        <li><a href="https://linkedin.com/company/studio-hexraei" target="_blank" rel="noopener noreferrer">LinkedIn</a></li>
+      </ul>
+    </div>
+  </footer>
+
+  <!-- Script -->
+  <script src="/js/main.js"></script>
+</body>
+</html>
+
+

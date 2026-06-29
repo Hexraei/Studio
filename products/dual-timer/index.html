@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Dual Timer — Studio Hexraei</title>
+  
+  <!-- SEO Metadata -->
+  <meta name="description" content="Dual Timer is a completed Pomodoro-style productivity application designed by Studio Hexraei to calculate focused vs elapsed time.">
+  <link rel="canonical" href="https://studio-hexraei.vercel.app/products/dual-timer">
+  <link rel="icon" type="image/png" href="/images/logo.png">
+
+  <!-- Stylesheet -->
+  <link rel="stylesheet" href="/css/style.css">
+
+  <!-- Schema.org Structured Data -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "SoftwareApplication",
+    "name": "Dual Timer",
+    "operatingSystem": "Web",
+    "applicationCategory": "ProductivityApplication",
+    "description": "A lightweight online timer designed for study sessions, work, and productivity workflows that require managing two independent timers."
+  }
+  </script>
+</head>
+<body class="product-page">
+
+  <!-- Navigation Header -->
+  <header id="site-header">
+    <div class="container navbar">
+      <a href="/" class="nav-brand">
+        <img src="/images/logo.png" alt="Studio Hexraei Logo">
+        <span>Studio Hexraei</span>
+      </a>
+      <nav aria-label="Main Navigation">
+        <ul class="nav-menu">
+          <li><a href="/" class="nav-link">Home</a></li>
+          <li><a href="/#projects-section" class="nav-link active">Products</a></li>
+          <li><a href="/about" class="nav-link">About</a></li>
+          <li><a href="/contact" class="nav-link">Contact</a></li>
+        </ul>
+      </nav>
+      <button class="hamburger" id="hamburger" aria-label="Toggle navigation menu">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- Mobile Overlay Navigation -->
+  <div class="mobile-nav-overlay" id="mobile-nav">
+    <nav aria-label="Mobile Navigation">
+      <ul class="mobile-menu-list">
+        <li><a href="/">Home</a></li>
+        <li><a href="/#projects-section">Products</a></li>
+        <li><a href="/about">About</a></li>
+        <li><a href="/contact">Contact</a></li>
+      </ul>
+    </nav>
+  </div>
+
+  <!-- Main Content -->
+  <main class="product-detail-wrapper">
+    <div class="container">
+      
+      <!-- Product Header -->
+      <div class="product-detail-header fade-in-up appeared">
+        <h1>Dual Timer</h1>
+        <div class="product-meta-row">
+          <div class="product-meta-item">Category: <span>Utility</span></div>
+          <div class="product-meta-item">Status: <span>Completed</span></div>
+        </div>
+      </div>
+
+      <!-- Detail Grid Layout -->
+      <div class="product-detail-content fade-in-up appeared">
+        
+        <!-- Main Column -->
+        <div class="product-detail-main">
+          
+          <!-- Introduction -->
+          <div class="detail-block">
+            <h2>Introduction</h2>
+            <p>Dual Timer is a lightweight productivity application designed to optimize study sessions and work routines. Operating as a Pomodoro-style timer, it calculates your total session time compared to your actual focus time to output an efficiency ratio.</p>
+          </div>
+
+          <!-- Problem -->
+          <div class="detail-block">
+            <h2>The Problem</h2>
+            <p>Standard timers and Pomodoro utilities operate on isolated intervals. When users pause the timer to take unplanned breaks, check notifications, or walk away, their productivity logs remain unadjusted. Traditional systems fail to capture the discrepancy between total session time (how long you spent sitting at your desk) and actual focus time (how long you were actively engaged in deep work).</p>
+          </div>
+
+          <!-- Solution -->
+          <div class="detail-block">
+            <h2>The Solution</h2>
+            <p>Dual Timer introduces a dual-clock engine that tracks session metrics in parallel. The tool records the total elapsed session duration from the moment you begin, alongside the active focus clock countdown. If you pause the focus timer, step away, or swap to the rest timer, the metrics engine continuously compares the intervals, calculating your exact Focus Ratio.</p>
+          </div>
+
+          <!-- Core Features -->
+          <div class="detail-block">
+            <h2>Core Features</h2>
+            <ul>
+              <li><strong>Focus Metrics Engine</strong>: Continuously computes focus percentage based on session time and countdown states.</li>
+              <li><strong>Dual Clock Tracking</strong>: Tracks total session time (from start to finish) vs actual focus time (active countdown).</li>
+              <li><strong>Pomodoro Presets</strong>: Pre-configured work and rest cycles (e.g. 25-minute focus, 5-minute break).</li>
+              <li><strong>Local Persistence</strong>: Stores historical session analytics inside your browser local storage.</li>
+              <li><strong>Focus Ratio Analytics</strong>: Displays a clean visual representation of focus efficiency (Focus Time / Total Session Time).</li>
+            </ul>
+          </div>
+
+        </div>
+
+        <!-- Sidebar Details -->
+        <div class="product-detail-side">
+          
+          <div class="side-panel">
+            <h3 class="side-panel-title">Technologies</h3>
+            <div class="detail-tech-stack">
+              <span class="tech-tag">HTML5</span>
+              <span class="tech-tag">CSS3</span>
+              <span class="tech-tag">JavaScript</span>
+              <span class="tech-tag">LocalStorage</span>
+            </div>
+          </div>
+
+
+        </div>
+
+      </div>
+
+    </div>
+  </main>
+
+  <!-- Footer -->
+  <footer>
+    <div class="container footer-content">
+      <div>
+        <span>Studio Hexraei &copy; 2026</span>
+      </div>
+      <ul class="footer-links">
+        <li><a href="/legal/privacy">Privacy Policy</a></li>
+        <li><a href="/legal/tos">Terms of Service</a></li>
+        <li><a href="/legal/cookies">Cookie Policy</a></li>
+        <li><a href="/legal/disclaimer">Disclaimer</a></li>
+        <li><a href="https://github.com/Hexraei" target="_blank" rel="noopener noreferrer">GitHub</a></li>
+        <li><a href="https://linkedin.com/company/studio-hexraei" target="_blank" rel="noopener noreferrer">LinkedIn</a></li>
+      </ul>
+    </div>
+  </footer>
+
+  <!-- Scripts -->
+  <script src="/js/main.js"></script>
+</body>
+</html>
+
+
+
+

@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>PlayPair — Studio Hexraei</title>
+  
+  <!-- SEO Metadata -->
+  <meta name="description" content="PlayPair is a synchronized local media playback desktop application designed by Studio Hexraei for Windows devices.">
+  <link rel="canonical" href="https://studio-hexraei.vercel.app/products/playpair">
+  <link rel="icon" type="image/png" href="/images/logo.png">
+
+  <!-- Stylesheet -->
+  <link rel="stylesheet" href="/css/style.css">
+
+  <!-- Schema.org Structured Data -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "SoftwareApplication",
+    "name": "PlayPair",
+    "operatingSystem": "Windows 10, Windows 11",
+    "applicationCategory": "MultimediaApplication",
+    "description": "A desktop application that synchronizes media playback between multiple Windows computers over a local network."
+  }
+  </script>
+</head>
+<body class="product-page">
+
+  <!-- Navigation Header -->
+  <header id="site-header">
+    <div class="container navbar">
+      <a href="/" class="nav-brand">
+        <img src="/images/logo.png" alt="Studio Hexraei Logo">
+        <span>Studio Hexraei</span>
+      </a>
+      <nav aria-label="Main Navigation">
+        <ul class="nav-menu">
+          <li><a href="/" class="nav-link">Home</a></li>
+          <li><a href="/#projects-section" class="nav-link active">Products</a></li>
+          <li><a href="/about" class="nav-link">About</a></li>
+          <li><a href="/contact" class="nav-link">Contact</a></li>
+        </ul>
+      </nav>
+      <button class="hamburger" id="hamburger" aria-label="Toggle navigation menu">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- Mobile Overlay Navigation -->
+  <div class="mobile-nav-overlay" id="mobile-nav">
+    <nav aria-label="Mobile Navigation">
+      <ul class="mobile-menu-list">
+        <li><a href="/">Home</a></li>
+        <li><a href="/#projects-section">Products</a></li>
+        <li><a href="/about">About</a></li>
+        <li><a href="/contact">Contact</a></li>
+      </ul>
+    </nav>
+  </div>
+
+  <!-- Main Content -->
+  <main class="product-detail-wrapper">
+    <div class="container">
+      
+      <!-- Product Header -->
+      <div class="product-detail-header fade-in-up appeared">
+        <h1>PlayPair</h1>
+        <div class="product-meta-row">
+          <div class="product-meta-item">Category: <span>Desktop Application</span></div>
+          <div class="product-meta-item">Status: <span>In Development</span></div>
+        </div>
+      </div>
+
+      <!-- Detail Grid Layout -->
+      <div class="product-detail-content fade-in-up appeared">
+        
+        <!-- Main Column -->
+        <div class="product-detail-main">
+          
+          <!-- Introduction -->
+          <div class="detail-block">
+            <h2>Introduction</h2>
+            <p>PlayPair is a Windows desktop utility designed to align media playback across multiple computer screens. It operates entirely over local area networks, guaranteeing sub-millisecond sync latency without external server configurations.</p>
+          </div>
+
+          <!-- Problem -->
+          <div class="detail-block">
+            <h2>The Problem</h2>
+            <p>Playing videos, streaming presentations, or sharing audio across multiple computers in the same space usually results in disorienting lag and manual play/pause alignment. Standard media utilities do not support cross-device synchronization, and existing network streaming tools require complex server configurations and high network bandwidth.</p>
+          </div>
+
+          <!-- Solution -->
+          <div class="detail-block">
+            <h2>The Solution</h2>
+            <p>PlayPair addresses this by running a lightweight, local communication protocol. The software automatically scans and discovers neighboring computers running the application on the local subnet. One host computer acts as the master, distributing exact playback coordinates, play/pause commands, and seeking timestamps to keep all displays in perfect alignment.</p>
+          </div>
+
+          <!-- Core Features -->
+          <div class="detail-block">
+            <h2>Core Features</h2>
+            <ul>
+              <li><strong>Real-Time Synchronization</strong>: Synchronizes media playback down to sub-millisecond offsets.</li>
+              <li><strong>Local Auto-Discovery</strong>: Locates neighboring devices instantly using zero-configuration network protocols.</li>
+              <li><strong>Subnet Communication</strong>: Operates entirely locally using UDP broadcast and TCP sockets, preserving external internet bandwidth.</li>
+              <li><strong>Shared Playback Controls</strong>: Master console allows play, pause, seek, and volume adjustments across all connected screens.</li>
+              <li><strong>Modern Windows Desktop Interface</strong>: Native Windows layout featuring responsive design elements.</li>
+            </ul>
+          </div>
+
+        </div>
+
+        <!-- Sidebar Details -->
+        <div class="product-detail-side">
+          
+          <div class="side-panel">
+            <h3 class="side-panel-title">Technologies</h3>
+            <div class="detail-tech-stack">
+              <span class="tech-tag">.NET</span>
+              <span class="tech-tag">C#</span>
+              <span class="tech-tag">WPF</span>
+              <span class="tech-tag">UDP Broadcast</span>
+            </div>
+          </div>
+
+
+        </div>
+
+      </div>
+
+    </div>
+  </main>
+
+  <!-- Footer -->
+  <footer>
+    <div class="container footer-content">
+      <div>
+        <span>Studio Hexraei &copy; 2026</span>
+      </div>
+      <ul class="footer-links">
+        <li><a href="/legal/privacy">Privacy Policy</a></li>
+        <li><a href="/legal/tos">Terms of Service</a></li>
+        <li><a href="/legal/cookies">Cookie Policy</a></li>
+        <li><a href="/legal/disclaimer">Disclaimer</a></li>
+        <li><a href="https://github.com/Hexraei" target="_blank" rel="noopener noreferrer">GitHub</a></li>
+        <li><a href="https://linkedin.com/company/studio-hexraei" target="_blank" rel="noopener noreferrer">LinkedIn</a></li>
+      </ul>
+    </div>
+  </footer>
+
+  <!-- Scripts -->
+  <script src="/js/main.js"></script>
+</body>
+</html>
+
+
+
+
