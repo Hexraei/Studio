@@ -180,7 +180,8 @@ const projectsData = {
       { title: "Concurrent Generation", desc: "Optimized in-memory font caching and parallel processing to generate hundreds of high-resolution PDFs concurrently." }
     ],
     techStack: ["Next.js", "React", "TailwindCSS", "PDF.js", "Prisma", "PostgreSQL", "Clerk", "pdf-lib"],
-    link: "/products/bulkcert"
+    link: "/products/bulkcert",
+    productionLink: "https://bulkcert.vercel.app/"
   }
 };
 
@@ -289,39 +290,44 @@ function updateDetailPane(id) {
     `;
   });
 
-  detailPane.innerHTML = `
-    <div class="detail-header">
-      <h3 class="detail-title">${data.name}</h3>
-      <div class="detail-meta">
-        ${priorityHeaderBadgeHtml}
-        <span class="badge badge-${data.statusCode}">${data.statusText}</span>
+    const liveLinkHtml = data.productionLink 
+      ? `<a href="${data.productionLink}" target="_blank" rel="noopener noreferrer" class="btn btn-primary">Visit Live Site</a>`
+      : "";
+
+    detailPane.innerHTML = `
+      <div class="detail-header">
+        <h3 class="detail-title">${data.name}</h3>
+        <div class="detail-meta">
+          ${priorityHeaderBadgeHtml}
+          <span class="badge badge-${data.statusCode}">${data.statusText}</span>
+        </div>
       </div>
-    </div>
-    
-    <div class="detail-section">
-      <h4 class="detail-section-title">Description</h4>
-      <p style="font-size: 1.1rem; line-height: 1.6; color: var(--text-secondary);">${data.shortDesc}</p>
-    </div>
-
-    <div class="detail-section">
-      <h4 class="detail-section-title">Key Points</h4>
-      <ul style="display: flex; flex-direction: column; gap: 0.5rem; margin-top: 0.5rem;">
-        ${capabilitiesHtml}
-      </ul>
-    </div>
-
-    ${(techHtml && data.statusCode !== 'future') ? `
-    <div class="detail-section">
-      <h4 class="detail-section-title">Technologies</h4>
-      <div class="detail-tech-stack">
-        ${techHtml}
+      
+      <div class="detail-section">
+        <h4 class="detail-section-title">Description</h4>
+        <p style="font-size: 1.1rem; line-height: 1.6; color: var(--text-secondary);">${data.shortDesc}</p>
       </div>
-    </div>` : ""}
 
-    <div class="detail-footer">
-      <a href="${data.link}" class="btn ${data.priority ? 'btn-primary' : ''}">
-        View Project
-      </a>
-    </div>
-  `;
+      <div class="detail-section">
+        <h4 class="detail-section-title">Key Points</h4>
+        <ul style="display: flex; flex-direction: column; gap: 0.5rem; margin-top: 0.5rem;">
+          ${capabilitiesHtml}
+        </ul>
+      </div>
+
+      ${(techHtml && data.statusCode !== 'future') ? `
+      <div class="detail-section">
+        <h4 class="detail-section-title">Technologies</h4>
+        <div class="detail-tech-stack">
+          ${techHtml}
+        </div>
+      </div>` : ""}
+
+      <div class="detail-footer" style="display: flex; gap: 1rem; flex-wrap: wrap;">
+        ${liveLinkHtml}
+        <a href="${data.link}" class="btn ${(!data.productionLink && data.priority) ? 'btn-primary' : ''}">
+          ${data.productionLink ? 'Read Case Study' : 'View Project'}
+        </a>
+      </div>
+    `;
 }
