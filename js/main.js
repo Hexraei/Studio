@@ -172,14 +172,15 @@ const projectsData = {
     priority: false,
     shortDesc: "BulkCert is a web application designed for event organizers, educators, and businesses to generate thousands of personalized, high-quality certificates in minutes. It streamlines the entire pipeline from design mapping to batch document export.",
     problem: "Event coordinators and educators frequently face the chore of creating personalized certificates for hundreds or thousands of participants. Manual tools are slow and error-prone, while standard mail-merge software lacks the visual precision and styling controls needed to place text accurately over custom PDF designs. Additionally, bulk document rendering often suffers from performance bottlenecks, causing servers to crash or timeout when rendering hundreds of files.",
-    solution: "BulkCert solves these challenges by providing an intuitive web-based visual editor alongside a highly optimized generation pipeline. Users upload their custom PDF templates, visually define dynamic text fields using draggable bounding boxes, and map them to columns in a spreadsheet. The system then processes the data concurrently in the background, rendering and packaging hundreds of custom certificates into a single download archive in seconds.",
+    solution: "BulkCert solves these challenges by providing an intuitive web-based visual editor alongside a highly optimized generation pipeline. Users upload their custom PDF templates, visually define dynamic text fields using draggable bounding boxes, and map them to columns in a spreadsheet. The system then processes the data concurrently in the background, rendering and packaging certificates into a single download archive, or distributing them directly via automated bulk email to each participant.",
     features: [
       { title: "Visual Field Editor", desc: "Drag, resize, and align dynamic fields over your PDF templates in real-time." },
       { title: "Intelligent Font Engine", desc: "Full support for standard and custom typography with automatic font-shrink capabilities to prevent text overflow." },
       { title: "Dynamic Column Mapping", desc: "Instantly match spreadsheet columns to dynamic visual fields with built-in validation checks." },
-      { title: "Concurrent Generation", desc: "Optimized in-memory font caching and parallel processing to generate hundreds of high-resolution PDFs concurrently." }
+      { title: "Concurrent Generation", desc: "Optimized in-memory font caching and parallel processing to generate hundreds of high-resolution PDFs concurrently." },
+      { title: "Automated Email Delivery", desc: "Bulk email personalized certificates directly to participants using mapped spreadsheet emails." }
     ],
-    techStack: ["Next.js", "React", "TailwindCSS", "PDF.js", "Prisma", "PostgreSQL", "Clerk", "pdf-lib"],
+    techStack: ["Next.js", "React", "TailwindCSS", "PDF.js", "Prisma", "PostgreSQL", "Clerk", "pdf-lib", "Resend"],
     link: "/products/bulkcert",
     productionLink: "https://bulkcert.vercel.app/"
   }
