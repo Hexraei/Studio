@@ -3,25 +3,25 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Studio Hexraei — Practical software products solving real-world problems</title>
+  <title>Studio Hexraei — Focused tools for tedious workflows</title>
   
   <!-- SEO Metadata -->
-  <meta name="description" content="Studio Hexraei is an independent software studio building practical software products focused on solving real-world problems. We research existing workflows and build simpler, faster, and more accessible tools.">
+  <meta name="description" content="Studio Hexraei is an independent software studio in Chennai. We study how people handle everyday workflows and build focused tools that make them simpler, plus websites for clients.">
   <link rel="canonical" href="https://studio-hexraei.vercel.app">
   <link rel="icon" type="image/png" href="/images/logo.png">
 
   <!-- Open Graph / Facebook -->
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://studio-hexraei.vercel.app">
-  <meta property="og:title" content="Studio Hexraei — Practical software products solving real-world problems">
-  <meta property="og:description" content="Studio Hexraei builds productivity, AI, and security platforms. We design software to make workflows simpler, faster, and more accessible.">
+  <meta property="og:title" content="Studio Hexraei — Focused tools for tedious workflows">
+  <meta property="og:description" content="Focused tools for tedious workflows, and websites for clients. Built by Studio Hexraei in Chennai.">
   <meta property="og:image" content="https://studio-hexraei.vercel.app/images/logo.png">
 
   <!-- Twitter -->
   <meta property="twitter:card" content="summary_large_image">
   <meta property="twitter:url" content="https://studio-hexraei.vercel.app">
-  <meta property="twitter:title" content="Studio Hexraei — Practical software products solving real-world problems">
-  <meta property="twitter:description" content="Studio Hexraei builds productivity, AI, and security platforms. We design software to make workflows simpler, faster, and more accessible.">
+  <meta property="twitter:title" content="Studio Hexraei — Focused tools for tedious workflows">
+  <meta property="twitter:description" content="Focused tools for tedious workflows, and websites for clients. Built by Studio Hexraei in Chennai.">
   <meta property="twitter:image" content="https://studio-hexraei.vercel.app/images/logo.png">
 
   <!-- Stylesheet -->
@@ -39,7 +39,7 @@
       "https://github.com/Hexraei",
       "https://linkedin.com/company/studio-hexraei"
     ],
-    "description": "An independent software studio building practical software products focused on solving real-world problems."
+    "description": "An independent software studio building focused tools for everyday workflows, and websites for clients."
   }
   </script>
 </head>
@@ -82,97 +82,199 @@
 
   <!-- Main Content -->
   <main>
-    
-    <!-- Hero Section -->
+
+    <!-- Hero -->
     <section class="hero">
-      <div class="container hero-content fade-in-up appeared">
-        <h1 id="main-headline">Building practical software products that solve real-world problems.</h1>
-        <p class="lead">Studio Hexraei is an independent software studio. We identify inefficient workflows, research how people solve them today, and build focused tools that make those processes simpler, faster, and more accessible.</p>
-              </div>
+      <div class="container hero-grid">
+        <div>
+          <h1 id="main-headline" class="rise" style="--i:0">Focused tools for tedious workflows.</h1>
+          <p class="lead rise" style="--i:1">Studio Hexraei studies how people handle a process today, then builds the smallest tool that makes it simpler. Two products are complete and three more are in development.</p>
+          <div class="hero-actions rise" style="--i:2">
+            <a href="#projects-section" class="btn btn-primary">See the work</a>
+            <a href="/contact" class="link-quiet">Get in touch</a>
+          </div>
+        </div>
+
+        <div class="timer-demo rise" style="--i:3" role="group" aria-label="Dual Timer demo">
+          <div class="timer-demo-head">
+            <p class="timer-demo-title">Dual Timer</p>
+            <span class="badge badge-completed">Completed</span>
+          </div>
+          <p class="timer-demo-note">A working slice of the idea. Start it, pause it, and watch the two clocks drift apart.</p>
+          <dl class="timer-demo-clocks">
+            <div>
+              <dt>On the clock</dt>
+              <dd><output id="td-total">00:00</output></dd>
+            </div>
+            <div class="is-focus">
+              <dt>Focused</dt>
+              <dd><output id="td-focus">00:00</output></dd>
+            </div>
+          </dl>
+          <div class="timer-demo-ratio">
+            <span>Focus</span>
+            <div class="timer-demo-bar"><i id="td-bar"></i></div>
+            <output id="td-pct">0%</output>
+          </div>
+          <div class="timer-demo-actions">
+            <button type="button" class="btn btn-primary" id="td-toggle">Start</button>
+            <button type="button" class="btn" id="td-reset">Reset</button>
+          </div>
+        </div>
+      </div>
     </section>
 
-    <!-- Split Pane Projects Section -->
+    <!-- Work -->
     <section class="section" id="projects-section">
       <div class="container">
-        <h2 class="section-title">Product Portfolio</h2>
-        <p style="margin-bottom: 3rem; max-width: 700px;">Our current portfolio spans productivity applications and platform services. Select a project below to examine the problem, solution, and core features.</p>
-        
-        <div class="split-pane fade-in-up">
-          <!-- Left List Panel -->
-          <div class="split-list" role="tablist" aria-label="Projects Selector">
-            <span class="split-list-title">Completed & In Development</span>
-            <button class="split-item active" data-project="dual-timer" role="tab" aria-selected="true">
-              <span>Dual Timer</span>
-              <span class="split-item-arrow">→</span>
-            </button>
-            <button class="split-item" data-project="playpair" role="tab" aria-selected="false">
-              <span>PlayPair</span>
-              <span class="split-item-arrow">→</span>
-            </button>
-            <button class="split-item" data-project="campfire" role="tab" aria-selected="false">
-              <span>Campfire</span>
-              <span class="split-item-arrow">→</span>
-            </button>
-            <button class="split-item" data-project="bulkcert" role="tab" aria-selected="false">
-              <span>BulkCert</span>
-              <span class="split-item-arrow">→</span>
-            </button>
-            <button class="split-item" data-project="abroad-assistance" role="tab" aria-selected="false">
-              <span>Abroad Assistance</span>
-              <span class="split-item-arrow">→</span>
-            </button>
+        <div class="section-head">
+          <h2>What we have built, and what is next.</h2>
+          <p>Each product starts from one slow, repetitive process. Open any of them to see the problem, the approach and the stack.</p>
+        </div>
 
-            <span class="split-list-title">Future Concepts</span>
-            <button class="split-item" data-project="klin" role="tab" aria-selected="false">
-              <span>AI App Creation Platform (Klin)</span>
-              <span class="split-item-arrow">→</span>
-            </button>
-            <button class="split-item" data-project="drift" role="tab" aria-selected="false">
-              <span>Drift</span>
-              <span class="split-item-arrow">→</span>
-            </button>
-          </div>
-
-          <!-- Right Details Panel -->
-          <div class="split-detail-pane" id="project-detail-pane">
-            <div class="split-content" id="project-detail-content">
-              <!-- Content injected dynamically via main.js -->
+        <h3 class="group-title">Completed</h3>
+        <div class="tile-grid">
+          <article class="tile">
+            <div class="tile-visual">
+              <ul class="mock-rows" aria-label="Example recipient list">
+                <li>Asha Raman <span class="is-sent">Sent</span></li>
+                <li>Karthik Subramani <span class="is-sent">Sent</span></li>
+                <li>Meera Iyer <span class="is-sent">Sent</span></li>
+                <li>Rohan Das <span>Queued</span></li>
+              </ul>
+              <p class="mock-label">Illustration with sample names, not real data.</p>
             </div>
-          </div>
+            <div class="tile-body">
+              <div class="tile-top">
+                <h4 class="tile-title"><a class="tile-link" href="/products/bulkcert">BulkCert</a></h4>
+                <span class="badge badge-completed">Completed</span>
+              </div>
+              <p class="tile-desc">Create hundreds of personalized certificates from a single template, then email each one to its recipient.</p>
+              <a class="tile-aux" href="https://bulkcert.vercel.app/" target="_blank" rel="noopener noreferrer">Visit the live app</a>
+              <ul class="tile-stack">
+                <li class="tech-tag">Next.js</li>
+                <li class="tech-tag">PostgreSQL</li>
+                <li class="tech-tag">Resend</li>
+              </ul>
+            </div>
+          </article>
+
+          <article class="tile">
+            <div class="tile-body">
+              <div class="tile-top">
+                <h4 class="tile-title"><a class="tile-link" href="/products/dual-timer">Dual Timer</a></h4>
+                <span class="badge badge-completed">Completed</span>
+              </div>
+              <p class="tile-desc">A lightweight online timer that shows how long you actually focused, not just how long the clock ran. The demo above uses the same idea.</p>
+            </div>
+          </article>
+        </div>
+
+        <h3 class="group-title">In development</h3>
+        <ul class="rule-grid">
+          <li>
+            <span class="badge badge-development">In Development</span>
+            <h4><a class="tile-link" href="/products/playpair">PlayPair</a></h4>
+            <p>Mirrors play, pause and seek between two or more computers, so a group can watch or listen in sync.</p>
+          </li>
+          <li>
+            <span class="badge badge-development">In Development</span>
+            <h4><a class="tile-link" href="/products/campfire">Campfire</a></h4>
+            <p>Product reviews from people who can show they own the product.</p>
+          </li>
+          <li>
+            <span class="badge badge-development">In Development</span>
+            <h4><a class="tile-link" href="/products/abroad-assistance">Abroad Assistance</a></h4>
+            <p>One place for the documents, deadlines and steps involved in moving to another country.</p>
+          </li>
+        </ul>
+
+        <h3 class="group-title">On the shelf</h3>
+        <ul class="shelf">
+          <li>
+            <h4><a class="tile-link" href="/products/ai-app-creation-platform">Klin</a></h4>
+            <p>Describe an app in plain language and get working software.</p>
+            <span class="badge badge-future">Future Project</span>
+          </li>
+          <li>
+            <h4><a class="tile-link" href="/products/drift">Drift</a></h4>
+            <p>Checks food packaging and labels against regulatory requirements before launch.</p>
+            <span class="badge badge-future">Future Project</span>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- Process -->
+    <section class="section section--band" id="process">
+      <div class="container">
+        <div class="section-head">
+          <h2>How we work</h2>
+        </div>
+        <ol class="steps">
+          <li>
+            <h3>Study the workflow</h3>
+            <p>Learn how people do the task today and where the time goes.</p>
+          </li>
+          <li>
+            <h3>Build the smallest useful tool</h3>
+            <p>Keep the scope tight, the layout readable and the engineering clean.</p>
+          </li>
+          <li>
+            <h3>Ship it and keep improving</h3>
+            <p>Release early, share the progress, and refine from real use.</p>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- Client websites -->
+    <section class="section" id="client-work">
+      <div class="container">
+        <div class="section-head">
+          <h2>We build websites for clients too.</h2>
+          <p>The same approach applies: understand what the site has to do, then build it fast and keep it simple.</p>
+        </div>
+        <ul class="rule-grid">
+          <li>
+            <h3>WISHALL</h3>
+            <p>Website for an NGO, rebuilt in Next.js.</p>
+          </li>
+          <li>
+            <h3>Best Hydraulics</h3>
+            <p>B2B storefront for industrial pneumatic and hydraulic components.</p>
+            <a class="tile-aux" href="https://best-hydraulics.vercel.app" target="_blank" rel="noopener noreferrer">Visit the site</a>
+          </li>
+          <li>
+            <h3>Printi Zoo Careers</h3>
+            <p>Hiring website for Printi Zoo.</p>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- About -->
+    <section class="section section--band" id="about-summary">
+      <div class="container split-two">
+        <h2>Software built around real problems, not trends.</h2>
+        <div>
+          <p>Every project begins with understanding an existing workflow, researching how people solve it today, and finding where software can make it simpler. We favor readable layouts, clean engineering and thoughtful design over marketing-heavy content.</p>
+          <a href="/about" class="link-quiet">Read our philosophy</a>
         </div>
       </div>
     </section>
 
-    <!-- About Summary Section -->
-    <section class="section" id="about-summary">
+    <!-- Contact -->
+    <section class="section section--last" id="contact-summary">
       <div class="container">
-        <h2 class="section-title">About the Studio</h2>
-        <div class="about-block fade-in-up">
-          <p class="lead">Studio Hexraei was created to build software around real-world problems rather than technology trends.</p>
-          <p>Every project begins with understanding an existing workflow, researching how people solve it today, and identifying opportunities to make that process simpler through software. We prioritize readable layouts, clean engineering, and thoughtful design over marketing-heavy content.</p>
-          <p><a href="/about" class="btn">Read our philosophy</a></p>
+        <div class="close-cta">
+        <h2>Have a workflow worth fixing?</h2>
+        <p>Tell us what you are trying to get done. Reach us on GitHub or LinkedIn, or start from the contact page.</p>
+        <div class="inline-links">
+          <a href="/contact" class="btn btn-primary">Get in touch</a>
+          <a href="https://github.com/Hexraei" target="_blank" rel="noopener noreferrer" class="link-quiet">GitHub</a>
+          <a href="https://linkedin.com/company/studio-hexraei" target="_blank" rel="noopener noreferrer" class="link-quiet">LinkedIn</a>
         </div>
-      </div>
-    </section>
-
-    <!-- Contact Section -->
-    <section class="section" id="contact-summary">
-      <div class="container">
-        <h2 class="section-title">Connect</h2>
-        <p style="margin-bottom: 3rem; max-width: 600px;">We believe in sharing our research and code. Follow our development updates or explore our source projects directly through our channels.</p>
-        <div class="contact-grid fade-in-up">
-          <div class="contact-channel">
-            <span class="channel-label">Open Source</span>
-            <h3 class="channel-title">GitHub Repository</h3>
-            <p>Explore codebase resources, active pull requests, and file issues for our open-source tools.</p>
-            <a href="https://github.com/Hexraei" target="_blank" rel="noopener noreferrer" class="channel-link">github.com/Hexraei</a>
-          </div>
-          <div class="contact-channel">
-            <span class="channel-label">Professional updates</span>
-            <h3 class="channel-title">LinkedIn Company Page</h3>
-            <p>Keep track of official product announcements, launch dates, and studio milestones.</p>
-            <a href="https://linkedin.com/company/studio-hexraei" target="_blank" rel="noopener noreferrer" class="channel-link">linkedin.com/company/studio-hexraei</a>
-          </div>
         </div>
       </div>
     </section>
