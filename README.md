@@ -22,7 +22,6 @@ Our pipeline spans utility applications, developer tools, and sandboxed executio
 * Abroad Assistance: Relocation workflow roadmap.
 * Klin: Natural language application compiler.
 * Drift: Food regulation scanning audit portal.
-* Ledge: Automated presentation generation tool.
 * BulkCert: High-performance bulk certificate generation and visual template mapping platform.
 
 Visit the live studio portfolio at https://studio-hexraei.vercel.app.

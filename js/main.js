@@ -146,24 +146,6 @@ const projectsData = {
     techStack: ["Python", "OpenCV", "FastAPI", "PostgreSQL"],
     link: "/products/drift"
   },
-  "ledge": {
-    name: "Ledge",
-    category: "Productivity",
-    statusText: "Future Project",
-    statusCode: "future",
-    priority: false,
-    shortDesc: "Ledge transforms technical projects into professional presentations. By combining AI research, structured storytelling, and automated slide generation, it helps teams prepare compelling presentations within minutes.",
-    problem: "Hackathon teams spend too many valuable hours designing slide decks instead of improving their product, yet poor presentations cause great ideas to fail.",
-    solution: "Ledge analyzes a project repository, extracts the core problem, solution, and codebase structure, and builds a professional pitch deck in minutes.",
-    features: [
-      { title: "Automated Outline", desc: "Generates slides matching classic pitch structures." },
-      { title: "Codebase Integration", desc: "Pulls architecture diagrams and details directly." },
-      { title: "Market Slide Builder", desc: "Performs quick live industry research on the topic." },
-      { title: "Clean Design Presets", desc: "Generates slides in high-end minimalist styling." }
-    ],
-    techStack: ["LLMs", "RAG", "Vite", "D3.js"],
-    link: "/products/ledge"
-  },
   "bulkcert": {
     name: "BulkCert",
     category: "Web Application",
