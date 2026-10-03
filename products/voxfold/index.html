@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Voxfold — Studio Hexraei</title>
+  
+  <!-- SEO Metadata -->
+  <meta name="description" content="Voxfold is a style linter for the copy voice AI-generated websites share. It flags named patterns, scores the text and fixes only the mechanical ones.">
+  <link rel="canonical" href="https://studio-hexraei.vercel.app/products/voxfold">
+  <link rel="icon" type="image/png" href="/images/logo.png">
+
+  <!-- Stylesheet -->
+  <link rel="stylesheet" href="/css/style.css">
+
+  <!-- Schema.org Structured Data -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "WebApplication",
+    "name": "Voxfold",
+    "operatingSystem": "Web",
+    "applicationCategory": "DeveloperApplication",
+    "description": "A style linter that flags the recognizable patterns of AI-generated website copy and gives text a style score."
+  }
+  </script>
+</head>
+<body class="product-page">
+
+  <!-- Navigation Header -->
+  <header id="site-header">
+    <div class="container navbar">
+      <a href="/" class="nav-brand">
+        <img src="/images/logo.png" alt="Studio Hexraei Logo">
+        <span>Studio Hexraei</span>
+      </a>
+      <nav aria-label="Main Navigation">
+        <ul class="nav-menu">
+          <li><a href="/" class="nav-link">Home</a></li>
+          <li><a href="/#projects-section" class="nav-link active">Products</a></li>
+          <li><a href="/about" class="nav-link">About</a></li>
+          <li><a href="/contact" class="nav-link">Contact</a></li>
+        </ul>
+      </nav>
+      <button class="hamburger" id="hamburger" aria-label="Toggle navigation menu">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- Mobile Overlay Navigation -->
+  <div class="mobile-nav-overlay" id="mobile-nav">
+    <nav aria-label="Mobile Navigation">
+      <ul class="mobile-menu-list">
+        <li><a href="/">Home</a></li>
+        <li><a href="/#projects-section">Products</a></li>
+        <li><a href="/about">About</a></li>
+        <li><a href="/contact">Contact</a></li>
+      </ul>
+    </nav>
+  </div>
+
+  <!-- Main Content -->
+  <main class="product-detail-wrapper">
+    <div class="container">
+      
+      <!-- Product Header -->
+      <div class="product-detail-header fade-in-up appeared">
+        <h1>Voxfold</h1>
+        <div class="product-meta-row">
+          <div class="product-meta-item">Category: <span>Developer Tools</span></div>
+          <div class="product-meta-item">Status: <span>In Development</span></div>
+        </div>
+      </div>
+
+      <!-- Detail Grid Layout -->
+      <div class="product-detail-content fade-in-up appeared">
+        
+        <!-- Main Column -->
+        <div class="product-detail-main">
+          
+          <div class="detail-block">
+            <h2>Introduction</h2>
+            <p>Voxfold is a style linter for the copy voice that AI-generated websites tend to share: em-dash clusters, &quot;it&#x27;s not just X, it&#x27;s Y&quot; constructions, &quot;Fast. Simple. Secure.&quot;, and words like &quot;seamlessly&quot; and &quot;robust&quot;. It flags those patterns, gives the text a style score, and fixes only the mechanical ones.</p>
+            <p>It is feature-complete for a first release and is not yet published to npm.</p>
+          </div>
+
+          <div class="detail-block">
+            <h2>The Problem</h2>
+            <p>Copy written by AI models shares a recognizable voice, and it is a quick tell that a page was never reviewed by a person. Rewriting it with another AI model only produces different filler.</p>
+          </div>
+
+          <div class="detail-block">
+            <h2>The Solution</h2>
+            <p>Voxfold flags specific, named patterns and leaves the rewriting to the author. It runs offline, never calls an AI model, and does not claim to know whether text was AI-written, only that it contains tells worth a second look.</p>
+            <p>On a dev server, clicking a flag opens the exact sentence for editing and writes the change back to the real source file.</p>
+          </div>
+
+          <div class="detail-block">
+            <h2>Core Features</h2>
+            <ul>
+              <li><strong>Pattern rules</strong>: About 60 starter rules covering buzzwords, intensifiers, openers and closers, punctuation and sentence structure.</li>
+              <li><strong>Style score</strong>: A deterministic score from 0 to 100, so the same text always gets the same number.</li>
+              <li><strong>Safe auto-fix</strong>: Applies only mechanical fixes, such as &quot;utilize&quot; to &quot;use&quot;. Anything without one obvious correction is flagged, never silently rewritten.</li>
+              <li><strong>Many formats</strong>: Lints Markdown and MDX, HTML, JSX and TSX, Vue, Svelte and Astro files, or a live URL.</li>
+              <li><strong>CI and pull requests</strong>: Fails a build below a score threshold, and a GitHub Action comments the score change on each pull request.</li>
+              <li><strong>Live edit overlay</strong>: A score badge and click-to-edit flags inside Vite, Astro and Next.js dev servers.</li>
+            </ul>
+          </div>
+
+        </div>
+
+        <!-- Sidebar Details -->
+        <div class="product-detail-side">
+          
+          <div class="side-panel">
+            <h3 class="side-panel-title">Technologies</h3>
+            <div class="detail-tech-stack">
+              <span class="tech-tag">TypeScript</span>
+              <span class="tech-tag">Node.js</span>
+              <span class="tech-tag">Vite</span>
+              <span class="tech-tag">Astro</span>
+              <span class="tech-tag">Next.js</span>
+            </div>
+          </div>
+
+        </div>
+
+      </div>
+
+    </div>
+  </main>
+
+  <!-- Footer -->
+  <footer>
+    <div class="container footer-content">
+      <div>
+        <span>Studio Hexraei &copy; 2026</span>
+      </div>
+      <ul class="footer-links">
+        <li><a href="/legal/privacy">Privacy Policy</a></li>
+        <li><a href="/legal/tos">Terms of Service</a></li>
+        <li><a href="/legal/cookies">Cookie Policy</a></li>
+        <li><a href="/legal/disclaimer">Disclaimer</a></li>
+        <li><a href="https://github.com/Hexraei" target="_blank" rel="noopener noreferrer">GitHub</a></li>
+        <li><a href="https://linkedin.com/company/studio-hexraei" target="_blank" rel="noopener noreferrer">LinkedIn</a></li>
+      </ul>
+    </div>
+  </footer>
+
+  <!-- Scripts -->
+  <script src="/js/main.js"></script>
+</body>
+</html>
+
+
+
+
