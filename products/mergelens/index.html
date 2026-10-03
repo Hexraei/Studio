@@ -6,7 +6,7 @@
   <title>MergeLens — Studio Hexraei</title>
   
   <!-- SEO Metadata -->
-  <meta name="description" content="MergeLens is an AI-assisted GitHub App that reviews dependency updates, explains their impact on your code and helps you merge with confidence.">
+  <meta name="description" content="MergeLens checks a dependency update against the code that uses it. It is a prototype that is being reworked as a small command-line tool.">
   <link rel="canonical" href="https://studio-hexraei.vercel.app/products/mergelens">
   <link rel="icon" type="image/png" href="/images/logo.png">
 
@@ -21,7 +21,7 @@
     "name": "MergeLens",
     "operatingSystem": "Web",
     "applicationCategory": "DeveloperApplication",
-    "description": "A GitHub App that reviews dependency updates and explains their impact on your own code."
+    "description": "A prototype that checks a dependency update against the code that uses it, being reworked as a command-line tool."
   }
   </script>
 </head>
@@ -71,7 +71,7 @@
         <h1>MergeLens</h1>
         <div class="product-meta-row">
           <div class="product-meta-item">Category: <span>Developer Tools</span></div>
-          <div class="product-meta-item">Status: <span>In Development</span></div>
+          <div class="product-meta-item">Status: <span>Prototype, being reworked</span></div>
         </div>
       </div>
 
@@ -83,29 +83,35 @@
           
           <div class="detail-block">
             <h2>Introduction</h2>
-            <p>MergeLens is an automated pull request review platform that protects a codebase from breaking changes introduced by dependency updates. It reviews an update, explains what it would affect in your own code, and helps you decide whether to merge.</p>
+            <p>MergeLens checks a dependency update against the code that uses it. Give it a package and two versions, and it should tell you which lines of your project use something that changed.</p>
           </div>
 
           <div class="detail-block">
-            <h2>The Problem</h2>
-            <p>Dependency update tools such as Dependabot and Renovate open pull requests whenever a new version appears, but they know nothing about the structure of your code. They do not show which of your functions an update would break.</p>
+            <h2>Where it stands</h2>
+            <p>MergeLens is a working prototype, not a finished product. An audit of the first design found that its answers were not reliable enough to trust, so it is being rebuilt as a small command-line tool instead of a hosted GitHub App.</p>
+            <p>The prototype can index a Python repository with tree-sitter, look up a package on PyPI and its advisories on OSV, and format a review. It does not yet do the main job well, and it should not be installed on a real repository.</p>
           </div>
 
           <div class="detail-block">
-            <h2>The Solution</h2>
-            <p>MergeLens connects a package update to your repository. It indexes your code, reads the release notes and security advisories for the new version, and works out which parts of your code are affected, with a risk and confidence score.</p>
-            <p>Where it finds a breaking change, it proposes a patch, checks the patch in a sandbox, and posts it as a GitHub Suggested Change.</p>
+            <h2>What is being changed</h2>
+            <p>The first version guessed at breaking changes by scanning a package&#x27;s README text. The rework compares the real public API of the two package versions, then matches the difference against how your code actually uses the package.</p>
+            <p>When it cannot check something, it will say it is unknown instead of calling the update safe. AI stays optional and is limited to summarizing the findings.</p>
           </div>
 
           <div class="detail-block">
-            <h2>Core Features</h2>
+            <h2>Planned in the rework</h2>
             <ul>
-              <li><strong>Code indexing</strong>: Parses the repository into syntax trees and builds call graphs of functions, signatures and external API use.</li>
-              <li><strong>Release intelligence</strong>: Pulls breaking changes, deprecations and known vulnerabilities for the new version from package registries and advisory databases.</li>
-              <li><strong>Impact scoring</strong>: Matches those changes against the call graph to find direct and indirect uses, with a risk and confidence score.</li>
-              <li><strong>Patch suggestions</strong>: Generates a fix for a breaking change, validates it with a syntax check and the test suite, and posts it as a Suggested Change.</li>
-              <li><strong>GitHub integration</strong>: Runs from webhooks, posts one consolidated review for multi-dependency pull requests, and gates the check status on confidence.</li>
+              <li><strong>Real API comparison</strong>: Downloads both versions of a package and lists removed names, renamed names and changed parameters.</li>
+              <li><strong>Complete usage matching</strong>: Understands every import style, and maps package names to import names, for example Pillow to PIL.</li>
+              <li><strong>Exact lines</strong>: Lists the files and lines in your project that use something that changed.</li>
+              <li><strong>Honest unknowns</strong>: Reports what it could not analyze instead of guessing.</li>
+              <li><strong>Optional summary</strong>: An AI-written summary of the findings, never the source of the risk level.</li>
             </ul>
+          </div>
+
+          <div class="detail-block">
+            <h2>Read the details</h2>
+            <p>The full audit, the list of known problems and the redesign plan are in the <a href="https://github.com/Hexraei/MergeLens#readme" target="_blank" rel="noopener noreferrer">project README on GitHub</a>.</p>
           </div>
 
         </div>
@@ -114,14 +120,12 @@
         <div class="product-detail-side">
           
           <div class="side-panel">
-            <h3 class="side-panel-title">Technologies</h3>
+            <h3 class="side-panel-title">Prototype stack</h3>
             <div class="detail-tech-stack">
               <span class="tech-tag">Python</span>
-              <span class="tech-tag">FastAPI</span>
               <span class="tech-tag">Tree-sitter</span>
-              <span class="tech-tag">NetworkX</span>
+              <span class="tech-tag">FastAPI</span>
               <span class="tech-tag">PostgreSQL</span>
-              <span class="tech-tag">Gemini</span>
             </div>
           </div>
 

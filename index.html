@@ -266,20 +266,22 @@
           <article class="cell c6">
             <div class="cell-art">
               <div class="doc diff" style="--r:-1.5deg" aria-hidden="true">
-                <p class="gone">- httpx==0.24.1</p>
-                <p class="add">+ httpx==0.27.0</p>
+                <p>examplelib 1.4 to 2.0</p>
+                <p class="gone">- removed: load_config()</p>
+                <p class="gone">- renamed: fetch() to get()</p>
                 <hr>
-                <p>3 call sites affected</p>
-                <p>Risk: medium</p>
-                <p>Confidence: high</p>
+                <p>Used in your code:</p>
+                <p>app/sync.py, line 41</p>
+                <p>app/jobs.py, line 12</p>
+                <span class="doc-tag">Planned output, illustration</span>
               </div>
             </div>
             <div class="cell-cap">
               <div class="cell-cap-top">
                 <h3><a class="cell-link" href="/products/mergelens">MergeLens</a></h3>
-                <span class="stamp stamp--dev">In development</span>
+                <span class="stamp stamp--dev">Prototype</span>
               </div>
-              <p>Reviews dependency updates, explains what they would break in your own code, and helps you merge with confidence.</p>
+              <p>Checks a dependency update against the code that uses it. The first version is being reworked as a command-line tool that compares the real API of both package versions.</p>
             </div>
           </article>
         </div>

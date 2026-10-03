@@ -19,6 +19,6 @@ Our pipeline spans utility applications, developer tools, and consumer apps:
 * BulkCert: High-performance bulk certificate generation and visual template mapping platform.
 * Voxfold: Style linter for AI-generated website copy.
 * Printi Zoo: Local-store quick commerce app for customers, store partners and delivery partners.
-* MergeLens: GitHub App that reviews dependency updates and explains their impact.
+* MergeLens: Prototype that checks a dependency update against the code that uses it, being reworked as a command-line tool.
 
 Visit the live studio portfolio at https://studio-hexraei.vercel.app.
