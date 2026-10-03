@@ -2,42 +2,6 @@
 
 // Projects Data for Homepage Split-Pane Selector
 const projectsData = {
-  "project-ember": {
-    name: "Project Ember",
-    category: "Developer Tools",
-    statusText: "In Development",
-    statusCode: "development",
-    priority: true,
-    shortDesc: "Project Ember is an open-source security platform designed to identify vulnerabilities in AI-generated applications before deployment. It combines static analysis, dependency inspection, and modern security practices into a developer-friendly workflow.",
-    problem: "AI-assisted development accelerates software creation but also introduces insecure code, outdated dependencies, and hidden vulnerabilities that are difficult to identify manually.",
-    solution: "Project Ember automatically analyzes generated applications, detects security weaknesses, and provides actionable recommendations before software reaches production.",
-    features: [
-      { title: "Static Code Analysis", desc: "Performs real-time inspection of code blocks." },
-      { title: "Dependency Scanning", desc: "Detects outdated or malicious packages." },
-      { title: "AI Security Audits", desc: "Specifically targets LLM-generated weaknesses." },
-      { title: "CI/CD Integration", desc: "Runs automatically in integration pipelines." }
-    ],
-    techStack: ["React", "Next.js", "Supabase", "LLMs"],
-    link: "/products/project-ember"
-  },
-  "project-cicada": {
-    name: "Project Cicada",
-    category: "Enterprise Security",
-    statusText: "Future Project",
-    statusCode: "future",
-    priority: true,
-    shortDesc: "Project Cicada provides an isolated runtime environment for executing AI-generated software safely. It focuses on containment, monitoring, and policy enforcement to reduce the risks associated with autonomous code generation.",
-    problem: "Running AI-generated applications directly on production systems introduces security risks ranging from unauthorized system access to malicious or unintended runtime behavior.",
-    solution: "Project Cicada executes applications inside controlled environments where permissions, resource usage, and system interactions are continuously monitored and enforced.",
-    features: [
-      { title: "Secure Sandbox", desc: "Isolates execution from the host operating system." },
-      { title: "Runtime Monitoring", desc: "Active telemetry on system calls and memory." },
-      { title: "Policy Enforcement", desc: "Dynamically restricts network and file access." },
-      { title: "Audit Logging", desc: "Full cryptographic records of all system events." }
-    ],
-    techStack: ["Linux Sandboxing", "Rust", "LLMs", "gRPC"],
-    link: "/products/project-cicada"
-  },
   "dual-timer": {
     name: "Dual Timer",
     category: "Utility",
@@ -236,8 +200,8 @@ document.addEventListener("DOMContentLoaded", () => {
       });
     });
 
-    // Load initial project details (Project Ember is active by default)
-    updateDetailPane("project-ember");
+    // Load initial project details (Dual Timer is active by default)
+    updateDetailPane("dual-timer");
   }
 });
 

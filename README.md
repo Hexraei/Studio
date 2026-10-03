@@ -14,8 +14,6 @@ We build practical, transparent, and focused software. We research raw problems 
 
 Our pipeline spans utility applications, developer tools, and sandboxed execution environments:
 
-* Project Ember: Open-source vulnerability analysis platform for LLM-generated code.
-* Project Cicada: Isolated sandbox runtime containment and security audit framework.
 * Dual Timer: Lightweight Pomodoro-style clock synchronization engine.
 * PlayPair: Synchronized media playback engine for local Windows systems.
 * Campfire: Verified ownership review platform.
