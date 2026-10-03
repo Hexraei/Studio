@@ -44,7 +44,7 @@ document.addEventListener("DOMContentLoaded", () => {
   }
 
   // Hero Dual Timer demo: "on the clock" keeps running once started, "focused" only while running.
-  const demo = document.querySelector(".timer-demo");
+  const demo = document.getElementById("td-toggle");
   if (demo) {
     const totalEl = document.getElementById("td-total");
     const focusEl = document.getElementById("td-focus");

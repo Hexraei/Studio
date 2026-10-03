@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Studio Hexraei — Focused tools for tedious workflows</title>
+  <title>Studio Hexraei — Software for the tedious part</title>
   
   <!-- SEO Metadata -->
   <meta name="description" content="Studio Hexraei is an independent software studio in Chennai. We study how people handle everyday workflows and build focused tools that make them simpler, plus websites for clients.">
@@ -13,14 +13,14 @@
   <!-- Open Graph / Facebook -->
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://studio-hexraei.vercel.app">
-  <meta property="og:title" content="Studio Hexraei — Focused tools for tedious workflows">
+  <meta property="og:title" content="Studio Hexraei — Software for the tedious part">
   <meta property="og:description" content="Focused tools for tedious workflows, and websites for clients. Built by Studio Hexraei in Chennai.">
   <meta property="og:image" content="https://studio-hexraei.vercel.app/images/logo.png">
 
   <!-- Twitter -->
   <meta property="twitter:card" content="summary_large_image">
   <meta property="twitter:url" content="https://studio-hexraei.vercel.app">
-  <meta property="twitter:title" content="Studio Hexraei — Focused tools for tedious workflows">
+  <meta property="twitter:title" content="Studio Hexraei — Software for the tedious part">
   <meta property="twitter:description" content="Focused tools for tedious workflows, and websites for clients. Built by Studio Hexraei in Chennai.">
   <meta property="twitter:image" content="https://studio-hexraei.vercel.app/images/logo.png">
 
@@ -87,121 +87,194 @@
     <section class="hero">
       <div class="container hero-grid">
         <div>
-          <h1 id="main-headline" class="rise" style="--i:0">Focused tools for tedious workflows.</h1>
-          <p class="lead rise" style="--i:1">Studio Hexraei studies how people handle a process today, then builds the smallest tool that makes it simpler. Two products are complete and three more are in development.</p>
-          <div class="hero-actions rise" style="--i:2">
-            <a href="#projects-section" class="btn btn-primary">See the work</a>
+          <h1 id="main-headline">Software for the tedious part.</h1>
+          <p class="lead">Studio Hexraei builds small tools that take a slow, repetitive process and make it quick. The Dual Timer on this page works. The rest are on the desk below.</p>
+          <div class="hero-actions">
+            <a href="#projects-section" class="btn btn-primary">See the desk</a>
             <a href="/contact" class="link-quiet">Get in touch</a>
           </div>
         </div>
 
-        <div class="timer-demo rise" style="--i:3" role="group" aria-label="Dual Timer demo">
-          <div class="timer-demo-head">
-            <p class="timer-demo-title">Dual Timer</p>
-            <span class="badge badge-completed">Completed</span>
-          </div>
-          <p class="timer-demo-note">A working slice of the idea. Start it, pause it, and watch the two clocks drift apart.</p>
-          <dl class="timer-demo-clocks">
-            <div>
-              <dt>On the clock</dt>
-              <dd><output id="td-total">00:00</output></dd>
+        <div class="hero-desk">
+          <div class="doc cert drop" style="--i:1" aria-hidden="true">
+            <div class="cert-in">
+              <p class="cert-kicker">Certificate of participation</p>
+              <p class="cert-name">Asha Raman</p>
+              <p class="cert-for">for completing the Intro to Data Workshop</p>
+              <div class="cert-foot"><span>Organizer</span><i class="seal"></i></div>
             </div>
-            <div class="is-focus">
-              <dt>Focused</dt>
-              <dd><output id="td-focus">00:00</output></dd>
-            </div>
-          </dl>
-          <div class="timer-demo-ratio">
-            <span>Focus</span>
-            <div class="timer-demo-bar"><i id="td-bar"></i></div>
-            <output id="td-pct">0%</output>
           </div>
-          <div class="timer-demo-actions">
-            <button type="button" class="btn btn-primary" id="td-toggle">Start</button>
-            <button type="button" class="btn" id="td-reset">Reset</button>
+
+          <div class="doc ticket drop" style="--i:2" role="group" aria-label="Dual Timer demo">
+            <div class="ticket-main">
+              <div class="ticket-head">
+                <p class="ticket-title">Dual Timer</p>
+                <span class="stamp">Completed</span>
+              </div>
+              <p class="ticket-note">A working slice of the idea. Start it, pause it, and watch the two clocks drift apart.</p>
+              <dl class="readouts">
+                <div>
+                  <dt>On the clock</dt>
+                  <dd><output id="td-total">00:00</output></dd>
+                </div>
+                <div class="is-focus">
+                  <dt>Focused</dt>
+                  <dd><output id="td-focus">00:00</output></dd>
+                </div>
+              </dl>
+              <div class="ratio">
+                <span>Focus</span>
+                <div class="ratio-bar"><i id="td-bar"></i></div>
+                <output id="td-pct">0%</output>
+              </div>
+            </div>
+            <div class="ticket-stub">
+              <div class="ticket-actions">
+                <button type="button" class="btn btn-primary" id="td-toggle">Start</button>
+                <button type="button" class="btn" id="td-reset">Reset</button>
+              </div>
+            </div>
           </div>
         </div>
       </div>
     </section>
 
-    <!-- Work -->
+    <!-- The desk -->
     <section class="section" id="projects-section">
       <div class="container">
         <div class="section-head">
-          <h2>What we have built, and what is next.</h2>
-          <p>Each product starts from one slow, repetitive process. Open any of them to see the problem, the approach and the stack.</p>
+          <h2>What is on the desk.</h2>
+          <p>Every product starts from a piece of paperwork, a chore or a slow process. Each one is drawn here as the thing it replaces. Open any of them for the problem, the approach and the stack.</p>
         </div>
 
-        <h3 class="group-title">Completed</h3>
-        <div class="tile-grid">
-          <article class="tile">
-            <div class="tile-visual">
-              <ul class="mock-rows" aria-label="Example recipient list">
-                <li>Asha Raman <span class="is-sent">Sent</span></li>
-                <li>Karthik Subramani <span class="is-sent">Sent</span></li>
-                <li>Meera Iyer <span class="is-sent">Sent</span></li>
-                <li>Rohan Das <span>Queued</span></li>
-              </ul>
-              <p class="mock-label">Illustration with sample names, not real data.</p>
-            </div>
-            <div class="tile-body">
-              <div class="tile-top">
-                <h4 class="tile-title"><a class="tile-link" href="/products/bulkcert">BulkCert</a></h4>
-                <span class="badge badge-completed">Completed</span>
+        <div class="desk">
+          <article class="cell c7">
+            <div class="cell-art">
+              <div class="doc cert" style="--r:-2deg" aria-hidden="true">
+                <div class="cert-in">
+                  <p class="cert-kicker">Certificate of achievement</p>
+                  <p class="cert-name">Meera Iyer</p>
+                  <p class="cert-for">one template, one row of your sheet per person</p>
+                  <div class="cert-foot"><span>Signed</span><i class="seal"></i></div>
+                </div>
+                <span class="doc-tag">Illustration</span>
               </div>
-              <p class="tile-desc">Create hundreds of personalized certificates from a single template, then email each one to its recipient.</p>
-              <a class="tile-aux" href="https://bulkcert.vercel.app/" target="_blank" rel="noopener noreferrer">Visit the live app</a>
-              <ul class="tile-stack">
-                <li class="tech-tag">Next.js</li>
-                <li class="tech-tag">PostgreSQL</li>
-                <li class="tech-tag">Resend</li>
-              </ul>
+            </div>
+            <div class="cell-cap">
+              <div class="cell-cap-top">
+                <h3><a class="cell-link" href="/products/bulkcert">BulkCert</a></h3>
+                <span class="stamp">Completed</span>
+              </div>
+              <p>Create hundreds of personalized certificates from a single template, then email each one to its recipient.</p>
+              <a class="cell-aux" href="https://bulkcert.vercel.app/" target="_blank" rel="noopener noreferrer">Visit the live app</a>
             </div>
           </article>
 
-          <article class="tile">
-            <div class="tile-body">
-              <div class="tile-top">
-                <h4 class="tile-title"><a class="tile-link" href="/products/dual-timer">Dual Timer</a></h4>
-                <span class="badge badge-completed">Completed</span>
+          <article class="cell c5">
+            <div class="cell-art">
+              <div class="doc ticket" style="--r:2deg" aria-hidden="true">
+                <div class="ticket-main">
+                  <div class="ticket-head">
+                    <p class="ticket-title">PlayPair</p>
+                  </div>
+                  <p class="ticket-note">Room code</p>
+                  <p class="code">LH93LL</p>
+                  <ul class="seats">
+                    <li><span>You</span><span>00:41:12</span></li>
+                    <li><span>Friend</span><span>00:41:12</span></li>
+                  </ul>
+                </div>
+                <div class="ticket-stub"><div class="barcode"></div></div>
               </div>
-              <p class="tile-desc">A lightweight online timer that shows how long you actually focused, not just how long the clock ran. The demo above uses the same idea.</p>
+            </div>
+            <div class="cell-cap">
+              <div class="cell-cap-top">
+                <h3><a class="cell-link" href="/products/playpair">PlayPair</a></h3>
+                <span class="stamp stamp--dev">In development</span>
+              </div>
+              <p>Mirrors play, pause and seek between two or more computers, so a group can watch or listen in sync.</p>
+            </div>
+          </article>
+
+          <article class="cell c5">
+            <div class="cell-art">
+              <div class="doc receipt" style="--r:-2deg" aria-hidden="true">
+                <h5>CAMPFIRE</h5>
+                <div class="row"><span>Wireless earbuds</span><span>1</span></div>
+                <div class="row"><span>Store</span><span>Sample Mart</span></div>
+                <hr>
+                <div class="row"><span>Receipt photo</span><span>read</span></div>
+                <div class="row"><span>Owner check</span><span>passed</span></div>
+                <span class="stamp">Verified</span>
+              </div>
+            </div>
+            <div class="cell-cap">
+              <div class="cell-cap-top">
+                <h3><a class="cell-link" href="/products/campfire">Campfire</a></h3>
+                <span class="stamp stamp--dev">In development</span>
+              </div>
+              <p>Product reviews from people who can show they own the product.</p>
+            </div>
+          </article>
+
+          <article class="cell c7">
+            <div class="cell-art">
+              <div class="doc sheet" style="--r:1.5deg" aria-hidden="true">
+                <h5>Moving abroad</h5>
+                <ul class="checks">
+                  <li class="is-done">Passport</li>
+                  <li class="is-done">Visa application</li>
+                  <li class="is-next">Proof of funds</li>
+                  <li>Housing</li>
+                  <li>Flights</li>
+                </ul>
+              </div>
+            </div>
+            <div class="cell-cap">
+              <div class="cell-cap-top">
+                <h3><a class="cell-link" href="/products/abroad-assistance">Abroad Assistance</a></h3>
+                <span class="stamp stamp--dev">In development</span>
+              </div>
+              <p>One place for the documents, deadlines and steps involved in moving to another country.</p>
+            </div>
+          </article>
+
+          <article class="cell">
+            <div class="cell-art">
+              <div class="doc draft" style="--r:-1deg" aria-hidden="true">
+                <p class="prompt">&gt; a booking app for my salon</p>
+                <div class="wire"><i></i><i></i><i></i><i></i></div>
+              </div>
+            </div>
+            <div class="cell-cap">
+              <div class="cell-cap-top">
+                <h3><a class="cell-link" href="/products/ai-app-creation-platform">Klin</a></h3>
+                <span class="stamp stamp--future">Future project</span>
+              </div>
+              <p>Describe an app in plain language and get working software.</p>
+            </div>
+          </article>
+
+          <article class="cell">
+            <div class="cell-art">
+              <div class="doc label" style="--r:1deg" aria-hidden="true">
+                <h5>Label check</h5>
+                <div class="row"><span>Contains: milk</span><span>declared</span></div>
+                <div class="row is-flag"><span>Contains: soy</span><span>not declared</span></div>
+                <div class="row"><span>Net weight</span><span>present</span></div>
+              </div>
+            </div>
+            <div class="cell-cap">
+              <div class="cell-cap-top">
+                <h3><a class="cell-link" href="/products/drift">Drift</a></h3>
+                <span class="stamp stamp--future">Future project</span>
+              </div>
+              <p>Checks food packaging and labels against regulatory requirements before launch.</p>
             </div>
           </article>
         </div>
 
-        <h3 class="group-title">In development</h3>
-        <ul class="rule-grid">
-          <li>
-            <span class="badge badge-development">In Development</span>
-            <h4><a class="tile-link" href="/products/playpair">PlayPair</a></h4>
-            <p>Mirrors play, pause and seek between two or more computers, so a group can watch or listen in sync.</p>
-          </li>
-          <li>
-            <span class="badge badge-development">In Development</span>
-            <h4><a class="tile-link" href="/products/campfire">Campfire</a></h4>
-            <p>Product reviews from people who can show they own the product.</p>
-          </li>
-          <li>
-            <span class="badge badge-development">In Development</span>
-            <h4><a class="tile-link" href="/products/abroad-assistance">Abroad Assistance</a></h4>
-            <p>One place for the documents, deadlines and steps involved in moving to another country.</p>
-          </li>
-        </ul>
-
-        <h3 class="group-title">On the shelf</h3>
-        <ul class="shelf">
-          <li>
-            <h4><a class="tile-link" href="/products/ai-app-creation-platform">Klin</a></h4>
-            <p>Describe an app in plain language and get working software.</p>
-            <span class="badge badge-future">Future Project</span>
-          </li>
-          <li>
-            <h4><a class="tile-link" href="/products/drift">Drift</a></h4>
-            <p>Checks food packaging and labels against regulatory requirements before launch.</p>
-            <span class="badge badge-future">Future Project</span>
-          </li>
-        </ul>
+        <p class="desk-note">Dual Timer, the ticket at the top of this page, is the seventh product. <a href="/products/dual-timer">Read about it</a>.</p>
       </div>
     </section>
 
@@ -209,7 +282,7 @@
     <section class="section section--band" id="process">
       <div class="container">
         <div class="section-head">
-          <h2>How we work</h2>
+          <h2>How it gets done.</h2>
         </div>
         <ol class="steps">
           <li>
@@ -232,10 +305,10 @@
     <section class="section" id="client-work">
       <div class="container">
         <div class="section-head">
-          <h2>We build websites for clients too.</h2>
+          <h2>Websites for clients, too.</h2>
           <p>The same approach applies: understand what the site has to do, then build it fast and keep it simple.</p>
         </div>
-        <ul class="rule-grid">
+        <ul class="jobs">
           <li>
             <h3>WISHALL</h3>
             <p>Website for an NGO, rebuilt in Next.js.</p>
@@ -243,7 +316,7 @@
           <li>
             <h3>Best Hydraulics</h3>
             <p>B2B storefront for industrial pneumatic and hydraulic components.</p>
-            <a class="tile-aux" href="https://best-hydraulics.vercel.app" target="_blank" rel="noopener noreferrer">Visit the site</a>
+            <a href="https://best-hydraulics.vercel.app" target="_blank" rel="noopener noreferrer">Visit the site</a>
           </li>
           <li>
             <h3>Printi Zoo Careers</h3>
@@ -256,7 +329,7 @@
     <!-- About -->
     <section class="section section--band" id="about-summary">
       <div class="container split-two">
-        <h2>Software built around real problems, not trends.</h2>
+        <h2>Built around real problems, not trends.</h2>
         <div>
           <p>Every project begins with understanding an existing workflow, researching how people solve it today, and finding where software can make it simpler. We favor readable layouts, clean engineering and thoughtful design over marketing-heavy content.</p>
           <a href="/about" class="link-quiet">Read our philosophy</a>
@@ -265,16 +338,14 @@
     </section>
 
     <!-- Contact -->
-    <section class="section section--last" id="contact-summary">
+    <section class="section section--night" id="contact-summary">
       <div class="container">
-        <div class="close-cta">
         <h2>Have a workflow worth fixing?</h2>
         <p>Tell us what you are trying to get done. Reach us on GitHub or LinkedIn, or start from the contact page.</p>
         <div class="inline-links">
           <a href="/contact" class="btn btn-primary">Get in touch</a>
           <a href="https://github.com/Hexraei" target="_blank" rel="noopener noreferrer" class="link-quiet">GitHub</a>
           <a href="https://linkedin.com/company/studio-hexraei" target="_blank" rel="noopener noreferrer" class="link-quiet">LinkedIn</a>
-        </div>
         </div>
       </div>
     </section>
