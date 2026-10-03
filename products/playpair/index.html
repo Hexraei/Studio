@@ -6,7 +6,7 @@
   <title>PlayPair — Studio Hexraei</title>
   
   <!-- SEO Metadata -->
-  <meta name="description" content="PlayPair is a synchronized local media playback desktop application designed by Studio Hexraei for Windows devices.">
+  <meta name="description" content="PlayPair is a Windows app that mirrors play, pause and seek between computers, so friends can watch or listen together in sync. An Android version is planned.">
   <link rel="canonical" href="https://studio-hexraei.vercel.app/products/playpair">
   <link rel="icon" type="image/png" href="/images/logo.png">
 
@@ -21,7 +21,7 @@
     "name": "PlayPair",
     "operatingSystem": "Windows 10, Windows 11",
     "applicationCategory": "MultimediaApplication",
-    "description": "A desktop application that synchronizes media playback between multiple Windows computers over a local network."
+    "description": "A Windows app that mirrors play, pause and seek between computers so friends can watch or listen together in sync."
   }
   </script>
 </head>
@@ -71,8 +71,13 @@
         <h1>PlayPair</h1>
         <div class="product-meta-row">
           <div class="product-meta-item">Category: <span>Desktop Application</span></div>
-          <div class="product-meta-item">Status: <span>In Development</span></div>
+          <div class="product-meta-item">Status: <span>Windows build available, Android planned</span></div>
         </div>
+        <p style="margin-top:1.5rem;display:flex;flex-wrap:wrap;gap:0.75rem 1.5rem;align-items:center">
+          <a class="btn btn-primary" href="https://github.com/Hexraei/PlayPair/raw/main/PlayPair-Portable.zip">Download for Windows</a>
+          <a class="link-quiet" href="https://github.com/Hexraei/PlayPair" target="_blank" rel="noopener noreferrer">View on GitHub</a>
+        </p>
+
       </div>
 
       <!-- Detail Grid Layout -->
@@ -84,30 +89,43 @@
           <!-- Introduction -->
           <div class="detail-block">
             <h2>Introduction</h2>
-            <p>PlayPair is a Windows desktop utility designed to align media playback across multiple computer screens. It operates entirely over local area networks, guaranteeing sub-millisecond sync latency without external server configurations.</p>
+            <p>PlayPair is a Windows app that mirrors play, pause and seek between two or more computers, so friends can watch or listen together in sync. It works with the player each person already has open: Spotify, Plex, VLC, and YouTube in Chrome or Brave.</p>
+            <p>It needs no accounts. One person creates a room, shares a 6-character code, and the others join.</p>
           </div>
 
-          <!-- Problem -->
+          <div class="detail-block">
+            <h2>Where it stands</h2>
+            <p>A portable Windows build is available to download. It connects through a shared relay server, which you can replace with your own. Android is the next direction, and it is planned, not started.</p>
+          </div>
+
           <div class="detail-block">
             <h2>The Problem</h2>
-            <p>Playing videos, streaming presentations, or sharing audio across multiple computers in the same space usually results in disorienting lag and manual play/pause alignment. Standard media utilities do not support cross-device synchronization, and existing network streaming tools require complex server configurations and high network bandwidth.</p>
+            <p>Watching or listening together at a distance usually means counting down to press play at the same moment, then fixing drift by hand. Most watch-together tools cover one service, or make everyone use the same app or browser extension.</p>
           </div>
 
-          <!-- Solution -->
           <div class="detail-block">
             <h2>The Solution</h2>
-            <p>PlayPair addresses this by running a lightweight, local communication protocol. The software automatically scans and discovers neighboring computers running the application on the local subnet. One host computer acts as the master, distributing exact playback coordinates, play/pause commands, and seeking timestamps to keep all displays in perfect alignment.</p>
+            <p>PlayPair does not stream anything. Each person plays their own copy or subscription, and PlayPair only shares the controls. When one person pauses or seeks, everyone else&#x27;s player does the same.</p>
           </div>
 
-          <!-- Core Features -->
+          <div class="detail-block">
+            <h2>Limits to know about</h2>
+            <p>Controls travel through a relay server over the internet, so players stay close together but not frame-exact. The sync logic tolerates small differences and recovers from drift. Each person needs their own access to what they are watching, and the free shared server may take a moment to wake up after being idle.</p>
+          </div>
+
+          <div class="detail-block">
+            <h2>What comes next</h2>
+            <p>An Android client would mirror the controls of the apps already on the phone, using the same rooms and relay, so a Windows laptop and an Android phone could share a room. iOS is unlikely, because the platform restricts one app from controlling another app&#x27;s playback.</p>
+          </div>
+
           <div class="detail-block">
             <h2>Core Features</h2>
             <ul>
-              <li><strong>Real-Time Synchronization</strong>: Synchronizes media playback down to sub-millisecond offsets.</li>
-              <li><strong>Local Auto-Discovery</strong>: Locates neighboring devices instantly using zero-configuration network protocols.</li>
-              <li><strong>Subnet Communication</strong>: Operates entirely locally using UDP broadcast and TCP sockets, preserving external internet bandwidth.</li>
-              <li><strong>Shared Playback Controls</strong>: Master console allows play, pause, seek, and volume adjustments across all connected screens.</li>
-              <li><strong>Modern Windows Desktop Interface</strong>: Native Windows layout featuring responsive design elements.</li>
+              <li><strong>Shared controls</strong>: Play, pause and seek in one player, and every other player follows.</li>
+              <li><strong>Works with your players</strong>: Detects what is playing through the Windows media session system, with no setup per app.</li>
+              <li><strong>No accounts</strong>: Share a 6-character room code. There is nothing to sign up for.</li>
+              <li><strong>Runs in the tray</strong>: Stays out of the way while you watch or listen.</li>
+              <li><strong>Self-hostable relay</strong>: Point the app at your own server with one line in a config file.</li>
             </ul>
           </div>
 
@@ -122,7 +140,8 @@
               <span class="tech-tag">.NET</span>
               <span class="tech-tag">C#</span>
               <span class="tech-tag">WPF</span>
-              <span class="tech-tag">UDP Broadcast</span>
+              <span class="tech-tag">SignalR</span>
+              <span class="tech-tag">Windows Media Session API</span>
             </div>
           </div>
 

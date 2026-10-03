@@ -15,7 +15,7 @@ We build practical, transparent, and focused software. We research raw problems 
 Our pipeline spans utility applications, developer tools, and consumer apps:
 
 * Dual Timer: Lightweight Pomodoro-style clock synchronization engine.
-* PlayPair: Synchronized media playback engine for local Windows systems.
+* PlayPair: Mirrors play, pause and seek between computers (Windows today, Android planned).
 * BulkCert: High-performance bulk certificate generation and visual template mapping platform.
 * Voxfold: Style linter for AI-generated website copy.
 * Printi Zoo: Local-store quick commerce app for customers, store partners and delivery partners.
