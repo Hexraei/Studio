@@ -59,8 +59,8 @@ const projectsData = {
   "abroad-assistance": {
     name: "Abroad Assistance",
     category: "Platform",
-    statusText: "Future Project",
-    statusCode: "future",
+    statusText: "In Development",
+    statusCode: "development",
     priority: false,
     shortDesc: "Abroad Assistance is a platform designed to simplify the complex process of relocating to another country. Whether someone is travelling for higher education, employment, business, or permanent migration, the platform brings together documentation, legal requirements, timelines, and personalized guidance into a single experience.",
     problem: "People moving abroad often navigate fragmented information spread across government websites, consultancies, and online forums, leading to costly documentation delays.",
